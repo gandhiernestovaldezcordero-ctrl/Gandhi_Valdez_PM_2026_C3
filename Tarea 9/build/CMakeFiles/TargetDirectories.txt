@@ -1,0 +1,4 @@
+C:/Users/Gandh/OneDrive/Desktop/openspec/build/CMakeFiles/ping_pong.dir
+C:/Users/Gandh/OneDrive/Desktop/openspec/build/CMakeFiles/chess.dir
+C:/Users/Gandh/OneDrive/Desktop/openspec/build/CMakeFiles/edit_cache.dir
+C:/Users/Gandh/OneDrive/Desktop/openspec/build/CMakeFiles/rebuild_cache.dir
